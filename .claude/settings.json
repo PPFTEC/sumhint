@@ -1,0 +1,8 @@
+{
+  "env": {
+    "AWS_AMPLIFY_TELEMETRY": "0"
+  },
+  "enabledPlugins": {
+    "aws-core@claude-plugins-official": true
+  }
+}

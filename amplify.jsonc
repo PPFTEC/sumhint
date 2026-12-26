@@ -1,0 +1,11 @@
+{
+  // The page is a static site. The backend holds only teams and their decisions: see migrations/.
+  "name": "sumhint",
+  "deploy": { "install": "npm ci --ignore-scripts", "build": "npm run build", "output_directory": "dist" },
+  "backend": {
+    "auth": {
+      "appName": "SumHint",
+      "emailAndPassword": { "enabled": true, "requireEmailVerification": true, "minPasswordLength": 12 }
+    }
+  }
+}

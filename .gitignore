@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env*
+.aws/
+.amplify/
+.claude/settings.local.json
+.DS_Store
+
+.secrets/
+/amplify.local.json
